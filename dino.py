@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-import curses, os, random, time
+try:
+    import curses
+except ImportError:
+    import subprocess, sys
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "windows-curses"])
+    import curses, os, random, time
 
 HS_FILE = os.path.expanduser("~/.local/share/dino_highscore")
 

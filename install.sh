@@ -27,6 +27,12 @@ elif command -v apk >/dev/null 2>&1; then
 elif command -v xbps-install >/dev/null 2>&1; then
     echo "-> Void Linux detected"
     sudo tar -xJvf "$DIR"/dino-run-1.0.0_1.noarch.xbps -C /
+elif [[ "$(uname -s)" == "Darwin" ]]; then
+    echo "-> macOS detected"
+    sudo mkdir -p /usr/local/bin && sudo cp "$DIR"/dino.py /usr/local/bin/dino && sudo chmod +x /usr/local/bin/dino
+elif [[ "$(uname -s)" == *BSD* ]]; then
+    echo "-> BSD (FreeBSD / OpenBSD / NetBSD) detected"
+    sudo mkdir -p /usr/local/bin && sudo cp "$DIR"/dino.py /usr/local/bin/dino && sudo chmod +x /usr/local/bin/dino
 else
     echo "-> Generic / Indie Linux detected (using universal tarball)"
     sudo tar -xzvf "$DIR"/dino-run-1.0.0-linux-universal.tar.gz -C /

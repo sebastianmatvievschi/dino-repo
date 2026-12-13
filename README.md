@@ -112,3 +112,29 @@ cd /tmp/dino-repo
 git add README.md
 git commit -m "Use standard package manager commands in Part 2 table"
 git push
+
+---
+
+## Part 3: Windows, macOS & BSD Installation
+
+### Windows 10 / 11 (PowerShell / Windows Terminal)
+Run in **PowerShell** (installs `dino.py`, `windows-curses`, and adds `dino` to your User PATH):
+```powershell
+irm https://github.com/install.ps1 | iex
+```
+
+### macOS (Homebrew or Direct Terminal)
+* **Via Homebrew:**
+  ```bash
+  brew install https://github.com/dino-run.rb
+  ```
+* **Direct Terminal (`curl`):**
+  ```bash
+  sudo curl -L https://github.com/dino.py -o /usr/local/bin/dino && sudo chmod +x /usr/local/bin/dino
+  ```
+
+### BSD (FreeBSD, OpenBSD, NetBSD, DragonFlyBSD)
+Install Python 3 (`pkg install python3` on FreeBSD, `pkg_add python3` on OpenBSD, or `pkgin install python311` on NetBSD) and run:
+```sh
+curl -L https://github.com/dino.py -o /usr/local/bin/dino && chmod +x /usr/local/bin/dino
+```
