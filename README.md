@@ -1,11 +1,4 @@
-rm -rf /tmp/dino-repo
-gh repo clone sebastianmatvievschi/dino-repo /tmp/dino-repo
-
-python3 -c '
-base = "https://github.com"
-pages = "https://github.io"
-
-readme = f"""# Dino Run — Offline Terminal Chrome Dino for Linux
+# Dino Run — Offline Terminal Chrome Dino for Linux
 
 ![Dino Run Gameplay Preview](preview.png)
 
