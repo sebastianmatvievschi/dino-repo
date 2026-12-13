@@ -1,7 +1,5 @@
 # Dino Run — Offline Terminal Chrome Dino for Linux
 
-![Dino Run Gameplay Preview](preview.png)
-
 A fast, lightweight, 100% offline terminal recreation of the classic Google Chrome T-Rex runner game built in Python (`curses`). Features smooth animation, dynamic day/night cycles, multi-height pterodactyls, scrolling desert pebbles, drifting clouds, milestone score flashes, a live run timer, and persistent high scores—packaged natively for every major Linux distribution family.
 
 ---
@@ -46,7 +44,7 @@ chmod +x install.sh
 
 ---
 
-### Option B: Install via Package Manager Repository (GitHub Pages)
+### Option B: Install via Official Package Manager Repository (GitHub Pages)
 
 #### 1. Arch Linux / CachyOS / EndeavourOS / Manjaro (`pacman`)
 Add the repository to `/etc/pacman.conf`:
@@ -94,9 +92,3 @@ sudo zypper refresh && sudo zypper install dino-run
 | **Alpine Linux** | `dino-run-1.0.0-r0.apk` | `sudo apk add --allow-untrusted dino-run-1.0.0-r0.apk` |
 | **Void Linux** | `dino-run-1.0.0_1.noarch.xbps` | `sudo tar -xJvf dino-run-1.0.0_1.noarch.xbps -C /` |
 | **Any Linux (Universal)** | `dino-run-1.0.0-linux-universal.tar.gz` | `sudo tar -xzvf dino-run-1.0.0-linux-universal.tar.gz -C /` |
-
----
-
-## License
-
-Released under the [MIT License](LICENSE).
