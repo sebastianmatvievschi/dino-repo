@@ -1,5 +1,5 @@
-import platform
 #!/usr/bin/env python3
+import platform
 try:
     import curses
 except ImportError:
