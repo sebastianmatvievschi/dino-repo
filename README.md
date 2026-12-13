@@ -62,7 +62,7 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
 | Linux Distribution Family | Package Manager | Normal Install Command |
 | :--- | :--- | :--- |
 | **Arch / CachyOS / EndeavourOS / Manjaro** | `pacman` | `sudo pacman -S dino-run` |
-| **Arch / CachyOS (`PKGBUILD`)** | `PKGBUILD` / `.SRCINFO` | `curl -fLO https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/PKGBUILD/dino-repo/main/dino-repo/main/PKGBUILD && makepkg -si` |
+| **Arch / CachyOS (`PKGBUILD`)** | `PKGBUILD` / `.SRCINFO` | `curl -fLO https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/PKGBUILD && makepkg -si` |
 | **Debian / Ubuntu / Kali / Mint / Pop!_OS** | `apt` | `sudo apt install dino-run` |
 | **Fedora / Nobara / RHEL** | `dnf` | `sudo dnf install dino-run` |
 | **openSUSE / SUSE** | `zypper` | `sudo zypper install dino-run` |
@@ -113,13 +113,13 @@ Released under the [MIT License](LICENSE).
 
 * **Windows 10 / 11 (`winget`):**
   ```powershell
-  curl -LO https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/PKGBUILD/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/SebastianMatvievschi.DinoRun.yaml
+  curl -LO https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/SebastianMatvievschi.DinoRun.yaml
   winget settings --enable LocalManifestFiles
   winget install --manifest SebastianMatvievschi.DinoRun.yaml
   ```
 * **macOS (`brew` — Homebrew Tap / Formula):**
   ```bash
-  brew install https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/PKGBUILD/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/dino-run.rb
+  brew install https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/dino-run.rb
   ```
 * **FreeBSD / GhostBSD / DragonFlyBSD (`pkg` repository):**
   ```sh
@@ -130,5 +130,5 @@ Released under the [MIT License](LICENSE).
   ```
 * **OpenBSD & NetBSD (`pkg_add` / `pkgin` tarball):**
   ```sh
-  ftp https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/PKGBUILD/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
+  ftp https://raw.githubusercontent.com/sebastianmatvievschi/dino-repo/main/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
   ```
