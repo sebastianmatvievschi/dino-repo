@@ -1,4 +1,4 @@
-# Dino Run — Offline Terminal Chrome Dino for Linux
+# Dino Run — Offline Terminal Chrome Dino
 
 ![Dino Run Gameplay Preview](preview.png)
 
