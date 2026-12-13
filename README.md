@@ -62,6 +62,7 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
 | Linux Distribution Family | Package Manager | Normal Install Command |
 | :--- | :--- | :--- |
 | **Arch / CachyOS / EndeavourOS / Manjaro** | `pacman` | `sudo pacman -S dino-run` |
+| **Arch / CachyOS (`PKGBUILD`)** | `PKGBUILD` / `.SRCINFO` | `curl -fLO https://https://githubusercontent.comsebastianmatvievschi/dino-repo/main/PKGBUILD && makepkg -si` |
 | **Debian / Ubuntu / Kali / Mint / Pop!_OS** | `apt` | `sudo apt install dino-run` |
 | **Fedora / Nobara / RHEL** | `dnf` | `sudo dnf install dino-run` |
 | **openSUSE / SUSE** | `zypper` | `sudo zypper install dino-run` |
