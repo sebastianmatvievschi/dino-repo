@@ -1,0 +1,18 @@
+PackageIdentifier: SebastianMatvievschi.DinoRun
+PackageVersion: 1.0.0
+PackageName: Dino Run
+Publisher: Sebastian Matvievschi
+License: MIT
+ShortDescription: Offline terminal Chrome Dino runner game
+PackageUrl: https://github.com
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: dino.cmd
+        PortableCommandAlias: dino
+    InstallerUrl: https://github.com
+    InstallerSha256: BE461F8F03E0524B9E088ECD8C9DEEFBEF0B81CFC6823248C8E3F05166EBB8C2
+ManifestType: singleton
+ManifestVersion: 1.6.0
