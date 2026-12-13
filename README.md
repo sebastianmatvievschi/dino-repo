@@ -76,25 +76,25 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
   ```ini
   [local-dino]
   SigLevel = Optional TrustAll
-  Server = {pages}
+  Server = https://github.io
   ```
   Then run: `sudo pacman -Sy dino-run`
 
 * **Debian / Ubuntu / Mint:**
   ```bash
-  echo "deb [trusted=yes] {pages} ./" | sudo tee /etc/apt/sources.list.d/dino.list
+  echo "deb [trusted=yes] https://github.io ./" | sudo tee /etc/apt/sources.list.d/dino.list
   sudo apt update && sudo apt install dino-run
   ```
 
 * **Fedora / RHEL:**
   ```bash
-  printf "[dino-run]\\nname=Dino Run Repo\\nbaseurl={pages}\\nenabled=1\\ngpgcheck=0\\n" | sudo tee /etc/yum.repos.d/dino.repo
+  printf "[dino-run]\\nname=Dino Run Repo\\nbaseurl=https://github.io\\nenabled=1\\ngpgcheck=0\\n" | sudo tee /etc/yum.repos.d/dino.repo
   sudo dnf install dino-run
   ```
 
 * **openSUSE / SUSE:**
   ```bash
-  sudo zypper addrepo --no-gpgcheck {pages} dino-run
+  sudo zypper addrepo --no-gpgcheck https://github.io dino-run
   sudo zypper refresh && sudo zypper install dino-run
   ```
 
@@ -103,15 +103,6 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
 ## License
 
 Released under the [MIT License](LICENSE).
-"""
-open("/tmp/dino-repo/README.md", "w").write(readme)
-'
-
-cp /tmp/dino-repo/README.md ~/dino-packages/out/README.md
-cd /tmp/dino-repo
-git add README.md
-git commit -m "Use standard package manager commands in Part 2 table"
-git push
 
 ---
 
@@ -121,13 +112,13 @@ git push
 
 * **Windows 10 / 11 (`winget`):**
   ```powershell
-  curl -LO https://github.com/SebastianMatvievschi.DinoRun.yaml
+  curl -LO https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/SebastianMatvievschi.DinoRun.yaml
   winget settings --enable LocalManifestFiles
   winget install --manifest SebastianMatvievschi.DinoRun.yaml
   ```
 * **macOS (`brew` — Homebrew Tap / Formula):**
   ```bash
-  brew install https://github.com/dino-run.rb
+  brew install https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/dino-run.rb
   ```
 * **FreeBSD / GhostBSD / DragonFlyBSD (`pkg` repository):**
   ```sh
@@ -138,5 +129,5 @@ git push
   ```
 * **OpenBSD & NetBSD (`pkg_add` / `pkgin` tarball):**
   ```sh
-  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
+  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
   ```
