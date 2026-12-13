@@ -117,12 +117,26 @@ git push
 
 ## Part 3: Windows, macOS & BSD Installation
 
-### Native Package Files (Windows, macOS & BSD)
+### Native Package Managers Across All 3 Non-Linux OS Families
 
-| Operating System | Package File | Package Manager / Installer Command |
-| :--- | :--- | :--- |
-| **Windows 10 / 11** | `dino-run-1.0.0-windows.zip` | Extract & double-click `install.bat` (or run `irm https://github.com/install.ps1 \| iex`) |
-| **macOS (Homebrew)** | `dino-run.rb` | `brew install https://github.com/dino-run.rb` |
-| **macOS (Tarball Package)** | `dino-run-1.0.0-macos-universal.tar.gz` | `sudo tar -xzvf dino-run-1.0.0-macos-universal.tar.gz -C /` |
-| **FreeBSD / GhostBSD** | `dino-run-1.0.0-freebsd.pkg` | `sudo pkg add dino-run-1.0.0-freebsd.pkg` |
-| **OpenBSD / NetBSD** | `dino-run-1.0.0-openbsd-netbsd.tgz` | `doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /` |
+* **Windows 10 / 11 (`winget`):**
+  ```powershell
+  curl -LO https://github.com/SebastianMatvievschi.DinoRun.yaml
+  winget settings --enable LocalManifestFiles
+  winget install --manifest SebastianMatvievschi.DinoRun.yaml
+  ```
+* **macOS (`brew` — Homebrew Tap / Formula):**
+  ```bash
+  brew install https://github.com/dino-run.rb
+  ```
+* **FreeBSD / GhostBSD / DragonFlyBSD (`pkg` repository):**
+  ```sh
+  sudo mkdir -p /usr/local/etc/pkg/repos
+  printf "dino: { url: "https://github.io", enabled: yes }
+" | sudo tee /usr/local/etc/pkg/repos/dino.conf
+  sudo pkg update && sudo pkg install -y dino-run
+  ```
+* **OpenBSD & NetBSD (`pkg_add` / `pkgin` tarball):**
+  ```sh
+  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
+  ```
