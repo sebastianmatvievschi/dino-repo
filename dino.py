@@ -1,3 +1,4 @@
+import platform
 #!/usr/bin/env python3
 try:
     import curses
