@@ -62,7 +62,7 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
 | Linux Distribution Family | Package Manager | Normal Install Command |
 | :--- | :--- | :--- |
 | **Arch / CachyOS / EndeavourOS / Manjaro** | `pacman` | `sudo pacman -S dino-run` |
-| **Arch / CachyOS (`PKGBUILD`)** | `PKGBUILD` / `.SRCINFO` | `curl -fLO https://https://githubusercontent.comsebastianmatvievschi/dino-repo/main/PKGBUILD && makepkg -si` |
+| **Arch / CachyOS (`PKGBUILD`)** | `PKGBUILD` / `.SRCINFO` | `curl -fLO https://githubusercontent.comsebastianmatvievschi/dino-repo/main/dino-repo/main/PKGBUILD && makepkg -si` |
 | **Debian / Ubuntu / Kali / Mint / Pop!_OS** | `apt` | `sudo apt install dino-run` |
 | **Fedora / Nobara / RHEL** | `dnf` | `sudo dnf install dino-run` |
 | **openSUSE / SUSE** | `zypper` | `sudo zypper install dino-run` |
@@ -77,25 +77,25 @@ Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s 
   ```ini
   [local-dino]
   SigLevel = Optional TrustAll
-  Server = https://github.io
+  Server = https://sebastianmatvievschi.github.io/dino-repo
   ```
   Then run: `sudo pacman -Sy dino-run`
 
 * **Debian / Ubuntu / Mint:**
   ```bash
-  echo "deb [trusted=yes] https://github.io ./" | sudo tee /etc/apt/sources.list.d/dino.list
+  echo "deb [trusted=yes] https://sebastianmatvievschi.github.io/dino-repo ./" | sudo tee /etc/apt/sources.list.d/dino.list
   sudo apt update && sudo apt install dino-run
   ```
 
 * **Fedora / RHEL:**
   ```bash
-  printf "[dino-run]\\nname=Dino Run Repo\\nbaseurl=https://github.io\\nenabled=1\\ngpgcheck=0\\n" | sudo tee /etc/yum.repos.d/dino.repo
+  printf "[dino-run]\\nname=Dino Run Repo\\nbaseurl=https://sebastianmatvievschi.github.io/dino-repo\\nenabled=1\\ngpgcheck=0\\n" | sudo tee /etc/yum.repos.d/dino.repo
   sudo dnf install dino-run
   ```
 
 * **openSUSE / SUSE:**
   ```bash
-  sudo zypper addrepo --no-gpgcheck https://github.io dino-run
+  sudo zypper addrepo --no-gpgcheck https://sebastianmatvievschi.github.io/dino-repo dino-run
   sudo zypper refresh && sudo zypper install dino-run
   ```
 
@@ -113,22 +113,22 @@ Released under the [MIT License](LICENSE).
 
 * **Windows 10 / 11 (`winget`):**
   ```powershell
-  curl -LO https://github.com/SebastianMatvievschi.DinoRun.yaml
+  curl -LO https://githubusercontent.comsebastianmatvievschi/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/SebastianMatvievschi.DinoRun.yaml
   winget settings --enable LocalManifestFiles
   winget install --manifest SebastianMatvievschi.DinoRun.yaml
   ```
 * **macOS (`brew` — Homebrew Tap / Formula):**
   ```bash
-  brew install https://github.com/dino-run.rb
+  brew install https://githubusercontent.comsebastianmatvievschi/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/dino-run.rb
   ```
 * **FreeBSD / GhostBSD / DragonFlyBSD (`pkg` repository):**
   ```sh
   sudo mkdir -p /usr/local/etc/pkg/repos
-  printf "dino: { url: "https://github.io", enabled: yes }
+  printf "dino: { url: "https://sebastianmatvievschi.github.io/dino-repo", enabled: yes }
 " | sudo tee /usr/local/etc/pkg/repos/dino.conf
   sudo pkg update && sudo pkg install -y dino-run
   ```
 * **OpenBSD & NetBSD (`pkg_add` / `pkgin` tarball):**
   ```sh
-  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
+  ftp https://githubusercontent.comsebastianmatvievschi/dino-repo/main/SebastianMatvievschi.DinoRun.yaml/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
   ```

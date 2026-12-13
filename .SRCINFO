@@ -2,12 +2,12 @@ pkgbase = dino-run
 	pkgdesc = Offline terminal Chrome Dino runner game built in Python curses
 	pkgver = 1.0.0
 	pkgrel = 1
-	url = https://https://github.comsebastianmatvievschi/dino-repo
+	url = https://github.comsebastianmatvievschi/dino-repo
 	arch = any
 	license = MIT
 	depends = python
-	source = dino.py::https://https://githubusercontent.comsebastianmatvievschi/dino-repo/main/dino.py
-	source = LICENSE::https://https://githubusercontent.comsebastianmatvievschi/dino-repo/main/LICENSE
+	source = dino.py::https://githubusercontent.comsebastianmatvievschi/dino-repo/main/dino.py
+	source = LICENSE::https://githubusercontent.comsebastianmatvievschi/dino-repo/main/LICENSE
 	sha256sums = 9f9eb4fb669aaba66265c23ec16aa79eea807f2df37630ed8c08729a058ed8c9
 	sha256sums = SKIP
 
