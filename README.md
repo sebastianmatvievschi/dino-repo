@@ -112,13 +112,13 @@ Released under the [MIT License](LICENSE).
 
 * **Windows 10 / 11 (`winget`):**
   ```powershell
-  curl -LO https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/SebastianMatvievschi.DinoRun.yaml
+  curl -LO https://github.com/SebastianMatvievschi.DinoRun.yaml
   winget settings --enable LocalManifestFiles
   winget install --manifest SebastianMatvievschi.DinoRun.yaml
   ```
 * **macOS (`brew` — Homebrew Tap / Formula):**
   ```bash
-  brew install https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/dino-run.rb
+  brew install https://github.com/dino-run.rb
   ```
 * **FreeBSD / GhostBSD / DragonFlyBSD (`pkg` repository):**
   ```sh
@@ -129,5 +129,5 @@ Released under the [MIT License](LICENSE).
   ```
 * **OpenBSD & NetBSD (`pkg_add` / `pkgin` tarball):**
   ```sh
-  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz/dino-run.rb/SebastianMatvievschi.DinoRun.yaml/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
+  ftp https://github.com/dino-run-1.0.0-openbsd-netbsd.tgz && doas tar -xzvf dino-run-1.0.0-openbsd-netbsd.tgz -C /
   ```
