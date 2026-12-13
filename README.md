@@ -60,24 +60,24 @@ chmod +x install.sh
 
 ---
 
-## Part 2: Wi-Fi / Network Installation (Online)
+## Part 2: Wi-Fi / Network Installation (Standard Package Managers)
 
-Use these methods when connected to Wi-Fi or Ethernet to download and install `dino-run` directly from GitHub.
+Connected to Wi-Fi or Ethernet? Install `dino-run` using your distribution'\''s normal package manager command once the repository is added.
 
-### 2A. Direct Wi-Fi / Network One-Liner (`curl` / `wget`)
+### 2A. Normal Package Manager Install Commands
 
-| Linux Distribution Family | Direct Online Install Command |
-| :--- | :--- |
-| **Arch / CachyOS / Manjaro** | `curl -LO {base}/dino-run-1.0.0-1-any.pkg.tar.zst && sudo pacman -U --noconfirm dino-run-1.0.0-1-any.pkg.tar.zst` |
-| **Debian / Ubuntu / Mint** | `curl -LO {base}/dino-run_1.0.0_all.deb && sudo apt update && sudo apt install -y ./dino-run_1.0.0_all.deb` |
-| **Fedora / RHEL / openSUSE** | `curl -LO {base}/dino-run-1.0.0-1.noarch.rpm && sudo dnf install -y ./dino-run-1.0.0-1.noarch.rpm` |
-| **Gentoo / Calculate Linux** | `curl -L {base}/dino-run-1.0.0.tbz2 \\| sudo tar -xj -C /` |
-| **Slackware** | `curl -LO {base}/dino-run-1.0.0-noarch-1.txz && sudo installpkg dino-run-1.0.0-noarch-1.txz` |
-| **Alpine Linux** | `wget {base}/dino-run-1.0.0-r0.apk && sudo apk add --allow-untrusted dino-run-1.0.0-r0.apk` |
-| **Void Linux** | `curl -L {base}/dino-run-1.0.0_1.noarch.xbps \\| sudo tar -xJ -C /` |
-| **Any Linux (Universal)** | `curl -L {base}/dino-run-1.0.0-linux-universal.tar.gz \\| sudo tar -xz -C /` |
+| Linux Distribution Family | Package Manager | Normal Install Command |
+| :--- | :--- | :--- |
+| **Arch / CachyOS / EndeavourOS / Manjaro** | `pacman` | `sudo pacman -S dino-run` |
+| **Debian / Ubuntu / Kali / Mint / Pop!_OS** | `apt` | `sudo apt install dino-run` |
+| **Fedora / Nobara / RHEL** | `dnf` | `sudo dnf install dino-run` |
+| **openSUSE / SUSE** | `zypper` | `sudo zypper install dino-run` |
+| **Gentoo / Calculate Linux** | `emerge` | `sudo emerge games-arcade/dino-run` |
+| **Alpine Linux** | `apk` | `sudo apk add dino-run` |
+| **Void Linux** | `xbps-install` | `sudo xbps-install -S dino-run` |
+| **Slackware** | `installpkg` | `sudo installpkg dino-run-1.0.0-noarch-1.txz` |
 
-### 2B. Package Manager Repository Setup (GitHub Pages)
+### 2B. One-Time Repository Setup (Required Before Using `pacman` / `apt` / `dnf` / `zypper`)
 
 * **Arch / CachyOS (`/etc/pacman.conf`):**
   ```ini
@@ -85,7 +85,7 @@ Use these methods when connected to Wi-Fi or Ethernet to download and install `d
   SigLevel = Optional TrustAll
   Server = {pages}
   ```
-  Run: `sudo pacman -Sy dino-run`
+  Then run: `sudo pacman -Sy dino-run`
 
 * **Debian / Ubuntu / Mint:**
   ```bash
@@ -117,5 +117,5 @@ open("/tmp/dino-repo/README.md", "w").write(readme)
 cp /tmp/dino-repo/README.md ~/dino-packages/out/README.md
 cd /tmp/dino-repo
 git add README.md
-git commit -m "Organize README into Offline and Wi-Fi/Network install sections"
+git commit -m "Use standard package manager commands in Part 2 table"
 git push
