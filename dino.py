@@ -317,7 +317,7 @@ def main(stdscr):
             lines = (BIRD_1 if (tick // 5) % 2 == 0 else BIRD_2) if ob["type"] == "bird" else ob["shape"]
             for i, line in enumerate(lines):
                 row = oy - len(lines) + 1 + i
-                if 0 <= row < h - 1 and 0 <= ox < w - len(line):
+                if 0 <= row < h - 1 and -len(line) < ox < w - 1:
                     s_part = line[-ox:] if ox < 0 else line; draw_x = 0 if ox < 0 else ox; (s_part and draw_x < w - 1) and stdscr.addstr(row, draw_x, s_part[:w - 1 - draw_x], curses.color_pair(1))
 
         frame = (tick // 4) % 2 == 0
