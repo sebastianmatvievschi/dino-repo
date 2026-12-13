@@ -1,0 +1,26 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*-
+PortSystem          1.0
+
+name                dino-run
+version             1.0.0
+categories          games
+platforms           darwin
+supported_archs     noarch
+license             MIT
+maintainers         nomaintainer
+description         Offline terminal Chrome Dino runner game
+long_description    Offline terminal Chrome Dino runner game built in Python curses.
+homepage            https://github.com
+master_sites        https://github.com
+distfiles           dino-run-1.0.0-macos-universal.tar.gz
+
+checksums           sha256  6227f6776c024f5f2258d2448683780d677035e46079128674dd4acffd9acbdb
+
+depends_run         port:python312
+
+use_configure       no
+build               {}
+
+destroot {
+    xinstall -m 0755 ${workpath}/usr/bin/dino ${destroot}${prefix}/bin/dino
+}
