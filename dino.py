@@ -6,7 +6,13 @@ except ImportError:
     subprocess.check_call([sys.executable, "-m", "pip", "install", "windows-curses"])
     import curses, os, random, time
 
-HS_FILE = os.path.expanduser("~/.local/share/dino_highscore")
+HS_FILE = (
+    os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "dino_highscore")
+    if platform.system() == "Windows" else
+    os.path.expanduser("~/Library/Application Support/dino_highscore")
+    if platform.system() == "Darwin" else
+    os.path.expanduser("~/.local/share/dino_highscore")
+)
 
 DINO_RUN_1 = [
     "       ▄███████▄",
